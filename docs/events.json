@@ -1,5 +1,12 @@
 [
   {
+    "ts": "2026-12-05T00:12:38+00:00",
+    "target": "system",
+    "kind": "heartbeat",
+    "severity": "info",
+    "detail": "Scheduled check OK — 1 target(s) all quiet"
+  },
+  {
     "ts": "2026-12-04T17:42:03+00:00",
     "target": "system",
     "kind": "heartbeat",
